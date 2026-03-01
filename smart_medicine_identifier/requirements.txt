@@ -1,6 +1,10 @@
+streamlit
 easyocr
 opencv-python
-numpy
+pandas
+deep-translator
+gtts
 google-generativeai
-streamlit
+pillow
+numpy
 python-dotenv
