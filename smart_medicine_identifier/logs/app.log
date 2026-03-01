@@ -1,0 +1,97 @@
+2026-02-26 16:45:55,342 - SmartMedicine - INFO - Image saved to temp\input_2ebde7bf17464587bdcccad810486b6a.jpg
+2026-02-26 16:45:55,346 - SmartMedicine - ERROR - Error during processing: Could not read image from temp\input_2ebde7bf17464587bdcccad810486b6a.jpg
+2026-02-26 16:46:11,859 - SmartMedicine - INFO - Image saved to temp\input_523c0e3b971c48d1a77a223903d06aa4.jpg
+2026-02-26 16:46:11,881 - SmartMedicine - INFO - Image preprocessing completed
+2026-02-26 16:46:12,209 - SmartMedicine - INFO - Extracted raw text: 
+2026-02-26 16:46:32,096 - SmartMedicine - INFO - Image saved to temp\input_d8a3ee4ae00a403db88793558d05e0fb.jpg
+2026-02-26 16:46:32,165 - SmartMedicine - INFO - Image preprocessing completed
+2026-02-26 16:46:39,984 - SmartMedicine - INFO - Extracted raw text: 4ex {diffcuvll Mig LCINo Meodizoi2 Mi24n op585/ Madumnindiaby 0 Kagng Namtang RoadFp Maning Nandii787 32 Sikim Micro LABS @Regdtrade) Mat Bao35 mrrrRre2 OOcetom Toblets 8 65 Eachuuncpated tabeecontains Raracetamol Gs0mg Store protecteg o lighte moistire 2 Jt temperature M5S: 'e5ureciedbyGeidlvg; digon" Dosage: FOver dose maybexirious tQLierl WARNING Taking: acetamoliore] {han dalw} dosermay cause senc "5 liver damage orallergic feactions eg.sweln Ofitheiface mouthiiand= troat;diiicultyingre  ug_ itchingorlash) MfgiGNo Mi6o 20 Madeinindia by @hioaly
+2026-02-26 16:46:39,986 - SmartMedicine - INFO - Cleaned text: 4ex diffcuvll mig lcino meodizoi2 mi24n op585 madumnindiaby 0 kagng namtang roadfp maning nandii787 32 sikim micro labs regdtrade mat bao35 mrrrrre2 oocetom toblets 8 65 eachuuncpated tabeecontains raracetamol gs0mg store protecteg o lighte moistire 2 jt temperature m5s e5ureciedbygeidlvg digon dosage fover dose maybexirious tqlierl warning taking acetamoliore han dalw dosermay cause senc 5 liver damage orallergic feactions egsweln ofitheiface mouthiiand troatdiiicultyingre ug itchingorlash mfgigno mi6o 20 madeinindia by hioaly
+2026-02-26 16:46:40,242 - modules.gemini_handler - ERROR - API failure: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-26 16:46:40,243 - SmartMedicine - ERROR - Error during processing: API failure: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-26 16:54:21,846 - SmartMedicine - INFO - Image saved to C:\Users\Shravan\Desktop\medicine_recognizer\smart_medicine_identifier\temp\input_3b69665c885b4cd4827da2641db31e25.jpg
+2026-02-26 16:54:21,915 - SmartMedicine - INFO - Image preprocessing completed
+2026-02-26 16:54:28,897 - SmartMedicine - INFO - Extracted raw text: 4ex {diffcuvll Mig LCINo Meodizoi2 Mi24n op585/ Madumnindiaby 0 Kagng Namtang RoadFp Maning Nandii787 32 Sikim Micro LABS @Regdtrade) Mat Bao35 mrrrRre2 OOcetom Toblets 8 65 Eachuuncpated tabeecontains Raracetamol Gs0mg Store protecteg o lighte moistire 2 Jt temperature M5S: 'e5ureciedbyGeidlvg; digon" Dosage: FOver dose maybexirious tQLierl WARNING Taking: acetamoliore] {han dalw} dosermay cause senc "5 liver damage orallergic feactions eg.sweln Ofitheiface mouthiiand= troat;diiicultyingre  ug_ itchingorlash) MfgiGNo Mi6o 20 Madeinindia by @hioaly
+2026-02-26 16:54:28,897 - SmartMedicine - INFO - Cleaned text: 4ex diffcuvll mig lcino meodizoi2 mi24n op585 madumnindiaby 0 kagng namtang roadfp maning nandii787 32 sikim micro labs regdtrade mat bao35 mrrrrre2 oocetom toblets 8 65 eachuuncpated tabeecontains raracetamol gs0mg store protecteg o lighte moistire 2 jt temperature m5s e5ureciedbygeidlvg digon dosage fover dose maybexirious tqlierl warning taking acetamoliore han dalw dosermay cause senc 5 liver damage orallergic feactions egsweln ofitheiface mouthiiand troatdiiicultyingre ug itchingorlash mfgigno mi6o 20 madeinindia by hioaly
+2026-02-26 16:54:29,123 - modules.gemini_handler - ERROR - API failure: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-26 16:54:29,129 - SmartMedicine - ERROR - Error during processing: API failure: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-01 17:44:36,322 - SmartMedicine - INFO - Image saved to C:\Users\D.Harsh Rao\OneDrive\Desktop\Smart-assiant\medicine_recognizer\smart_medicine_identifier\temp\input_8983bb4347f14ff280f2ee74683c4b28.jpg
+2026-03-01 17:44:36,339 - SmartMedicine - INFO - Image preprocessing completed
+2026-03-01 17:44:42,944 - SmartMedicine - INFO - Extracted raw text: D3155 Dal55 Dolo 5 Dab 850 Dol s50 Dobo5 Dob05 To Paracetamol Tablets IP 03650 840 1M0JIiJEl
+2026-03-01 17:44:42,945 - SmartMedicine - INFO - Cleaned text: d3155 dal55 dolo 5 dab 850 dol s50 dobo5 dob05 to paracetamol tablets ip 03650 840 1m0jiijel
+2026-03-01 17:44:55,085 - modules.gemini_handler - ERROR - API failure: 
+  No API_KEY or ADC found. Please either:
+    - Set the `GOOGLE_API_KEY` environment variable.
+    - Manually pass the key with `genai.configure(api_key=my_api_key)`.
+    - Or set up Application Default Credentials, see https://ai.google.dev/gemini-api/docs/oauth for more information.
+2026-03-01 17:44:55,086 - SmartMedicine - ERROR - Error during processing: API failure: 
+  No API_KEY or ADC found. Please either:
+    - Set the `GOOGLE_API_KEY` environment variable.
+    - Manually pass the key with `genai.configure(api_key=my_api_key)`.
+    - Or set up Application Default Credentials, see https://ai.google.dev/gemini-api/docs/oauth for more information.
+2026-03-01 17:45:54,473 - SmartMedicine - INFO - Image saved to C:\Users\D.Harsh Rao\OneDrive\Desktop\Smart-assiant\medicine_recognizer\smart_medicine_identifier\temp\input_df08b99d527c46669a4f673d86b637e4.jpg
+2026-03-01 17:45:54,488 - SmartMedicine - INFO - Image preprocessing completed
+2026-03-01 17:46:00,339 - SmartMedicine - INFO - Extracted raw text: D3155 Dal55 Dolo 5 Dab 850 Dol s50 Dobo5 Dob05 To Paracetamol Tablets IP 03650 840 1M0JIiJEl
+2026-03-01 17:46:00,341 - SmartMedicine - INFO - Cleaned text: d3155 dal55 dolo 5 dab 850 dol s50 dobo5 dob05 to paracetamol tablets ip 03650 840 1m0jiijel
+2026-03-01 17:46:08,535 - SmartMedicine - INFO - Received response from Gemini API
+2026-03-01 17:58:40,592 - SmartMedicine - INFO - Image saved to C:\Users\D.Harsh Rao\OneDrive\Desktop\Smart-assiant\medicine_recognizer\smart_medicine_identifier\temp\input_4a2a9f5459e2421e9f0569f6f2495f03.jpg
+2026-03-01 17:58:40,608 - SmartMedicine - INFO - Image preprocessing completed
+2026-03-01 17:58:46,245 - SmartMedicine - INFO - Extracted raw text: D3155 Dal55 Dolo 5 Dab 850 Dol s50 Dobo5 Dob05 To Paracetamol Tablets IP 03650 840 1M0JIiJEl
+2026-03-01 17:58:46,246 - SmartMedicine - INFO - Cleaned text: d3155 dal55 dolo 5 dab 850 dol s50 dobo5 dob05 to paracetamol tablets ip 03650 840 1m0jiijel
+2026-03-01 17:58:55,284 - SmartMedicine - INFO - Received response from Gemini API
+2026-03-01 18:08:38,517 - SmartMedicine - INFO - Image saved to C:\Users\D.Harsh Rao\OneDrive\Desktop\Smart-assiant\medicine_recognizer\smart_medicine_identifier\temp\input_1c6ac90857c44d5a9f046cf0817a6904.jpg
+2026-03-01 18:08:38,533 - SmartMedicine - INFO - Image preprocessing completed
+2026-03-01 18:08:40,692 - SmartMedicine - INFO - Extracted raw text: D3155 Dal55 Dolo 5 Dab 850 Dol s50 Dobo5 Dob05 To Paracetamol Tablets IP 03650 840 1M0JIiJEl
+2026-03-01 18:08:40,693 - SmartMedicine - INFO - Cleaned text: d3155 dal55 dolo 5 dab 850 dol s50 dobo5 dob05 to paracetamol tablets ip 03650 840 1m0jiijel
+2026-03-01 18:08:48,814 - SmartMedicine - INFO - Received response from Gemini API
+2026-03-01 18:13:48,205 - SmartMedicine - INFO - Image saved to C:\Users\D.Harsh Rao\OneDrive\Desktop\Smart-assiant\medicine_recognizer\smart_medicine_identifier\temp\input_c300ac1f97f24bda8d3a607067604a43.jpg
+2026-03-01 18:13:48,224 - SmartMedicine - INFO - Image preprocessing completed
+2026-03-01 18:13:50,155 - SmartMedicine - INFO - Extracted raw text: D3155 Dal55 Dolo 5 Dab 850 Dol s50 Dobo5 Dob05 To Paracetamol Tablets IP 03650 840 1M0JIiJEl
+2026-03-01 18:13:50,156 - SmartMedicine - INFO - Cleaned text: d3155 dal55 dolo 5 dab 850 dol s50 dobo5 dob05 to paracetamol tablets ip 03650 840 1m0jiijel
+2026-03-01 18:14:00,179 - SmartMedicine - INFO - Received response from Gemini API
+2026-03-01 18:21:05,154 - SmartMedicine - INFO - Image saved to C:\Users\D.Harsh Rao\OneDrive\Desktop\Smart-assiant\medicine_recognizer\smart_medicine_identifier\temp\input_7157524c552a4ba2998cb3d05faab971.jpg
+2026-03-01 18:21:05,176 - SmartMedicine - INFO - Image preprocessing completed
+2026-03-01 18:21:07,106 - SmartMedicine - INFO - Extracted raw text: D3155 Dal55 Dolo 5 Dab 850 Dol s50 Dobo5 Dob05 To Paracetamol Tablets IP 03650 840 1M0JIiJEl
+2026-03-01 18:21:07,107 - SmartMedicine - INFO - Cleaned text: d3155 dal55 dolo 5 dab 850 dol s50 dobo5 dob05 to paracetamol tablets ip 03650 840 1m0jiijel
+2026-03-01 18:21:17,944 - SmartMedicine - INFO - Received response from Gemini API
+2026-03-01 18:21:51,552 - SmartMedicine - INFO - Image saved to C:\Users\D.Harsh Rao\OneDrive\Desktop\Smart-assiant\medicine_recognizer\smart_medicine_identifier\temp\input_ddb16355785b4575b59bb25e1f615d87.jpg
+2026-03-01 18:21:51,564 - SmartMedicine - INFO - Image preprocessing completed
+2026-03-01 18:21:53,190 - SmartMedicine - INFO - Extracted raw text: D3155 Dal55 Dolo 5 Dab 850 Dol s50 Dobo5 Dob05 To Paracetamol Tablets IP 03650 840 1M0JIiJEl
+2026-03-01 18:21:53,192 - SmartMedicine - INFO - Cleaned text: d3155 dal55 dolo 5 dab 850 dol s50 dobo5 dob05 to paracetamol tablets ip 03650 840 1m0jiijel
+2026-03-01 18:21:58,592 - SmartMedicine - INFO - Received response from Gemini API
+2026-03-01 18:32:24,129 - SmartMedicine - INFO - Image saved to C:\Users\D.Harsh Rao\OneDrive\Desktop\Smart-assiant\medicine_recognizer\smart_medicine_identifier\temp\input_ba2c54c47b114ac9a981a03f55ee25f7.jpg
+2026-03-01 18:32:24,144 - SmartMedicine - INFO - Image preprocessing completed
+2026-03-01 18:32:26,560 - SmartMedicine - INFO - Extracted raw text: D3155 Dal55 Dolo 5 Dab 850 Dol s50 Dobo5 Dob05 To Paracetamol Tablets IP 03650 840 1M0JIiJEl
+2026-03-01 18:32:26,561 - SmartMedicine - INFO - Cleaned text: d3155 dal55 dolo 5 dab 850 dol s50 dobo5 dob05 to paracetamol tablets ip 03650 840 1m0jiijel
+2026-03-01 18:32:36,935 - SmartMedicine - INFO - Received response from Gemini API
+2026-03-01 18:48:33,006 - SmartMedicine - INFO - Image saved to C:\Users\D.Harsh Rao\OneDrive\Desktop\Smart-assiant\medicine_recognizer\smart_medicine_identifier\temp\input_90853d857d8747558d2775872212d77c.jpg
+2026-03-01 18:48:33,025 - SmartMedicine - INFO - Image preprocessing completed
+2026-03-01 18:48:35,052 - SmartMedicine - INFO - Extracted raw text: D3155 Dal55 Dolo 5 Dab 850 Dol s50 Dobo5 Dob05 To Paracetamol Tablets IP 03650 840 1M0JIiJEl
+2026-03-01 18:48:35,053 - SmartMedicine - INFO - Cleaned text: d3155 dal55 dolo 5 dab 850 dol s50 dobo5 dob05 to paracetamol tablets ip 03650 840 1m0jiijel
+2026-03-01 18:48:41,693 - SmartMedicine - INFO - Received response from Gemini API
+2026-03-01 18:57:51,384 - SmartMedicine - INFO - Image saved to C:\Users\D.Harsh Rao\OneDrive\Desktop\Smart-assiant\medicine_recognizer\smart_medicine_identifier\temp\input_115267ba9f1043a4bf23357f06bc3dba.jpg
+2026-03-01 18:57:51,403 - SmartMedicine - INFO - Image preprocessing completed
+2026-03-01 18:57:53,384 - SmartMedicine - INFO - Extracted raw text: D3155 Dal55 Dolo 5 Dab 850 Dol s50 Dobo5 Dob05 To Paracetamol Tablets IP 03650 840 1M0JIiJEl
+2026-03-01 18:57:53,386 - SmartMedicine - INFO - Cleaned text: d3155 dal55 dolo 5 dab 850 dol s50 dobo5 dob05 to paracetamol tablets ip 03650 840 1m0jiijel
+2026-03-01 18:58:02,574 - SmartMedicine - INFO - Received response from Gemini API
+2026-03-01 18:58:45,381 - SmartMedicine - INFO - Image saved to C:\Users\D.Harsh Rao\OneDrive\Desktop\Smart-assiant\medicine_recognizer\smart_medicine_identifier\temp\input_7c290e063c70402e8d8598b2c0f8745a.jpg
+2026-03-01 18:58:45,391 - SmartMedicine - INFO - Image preprocessing completed
+2026-03-01 18:58:47,075 - SmartMedicine - INFO - Extracted raw text: D3155 Dal55 Dolo 5 Dab 850 Dol s50 Dobo5 Dob05 To Paracetamol Tablets IP 03650 840 1M0JIiJEl
+2026-03-01 18:58:47,075 - SmartMedicine - INFO - Cleaned text: d3155 dal55 dolo 5 dab 850 dol s50 dobo5 dob05 to paracetamol tablets ip 03650 840 1m0jiijel
+2026-03-01 18:59:00,233 - SmartMedicine - INFO - Received response from Gemini API
+2026-03-01 19:22:09,895 - SmartMedicine - INFO - Image saved to C:\Users\D.Harsh Rao\OneDrive\Desktop\Smart-assiant\medicine_recognizer\smart_medicine_identifier\temp\input_30bdc7a892e84d7d9295c6d1fbb49b99.jpg
+2026-03-01 19:22:09,923 - SmartMedicine - INFO - Image preprocessing completed
+2026-03-01 19:22:13,483 - SmartMedicine - INFO - Extracted raw text: D3155 Dal55 Dolo 5 Dab 850 Dol s50 Dobo5 Dob05 To Paracetamol Tablets IP 03650 840 1M0JIiJEl
+2026-03-01 19:22:13,491 - SmartMedicine - INFO - Cleaned text: d3155 dal55 dolo 5 dab 850 dol s50 dobo5 dob05 to paracetamol tablets ip 03650 840 1m0jiijel
+2026-03-01 19:22:25,338 - SmartMedicine - INFO - Received response from Gemini API
+2026-03-01 19:29:26,771 - easyocr.easyocr - WARNING - Neither CUDA nor MPS are available - defaulting to CPU. Note: This module is much faster with a GPU.
+2026-03-01 19:29:55,797 - SmartMedicine - INFO - Image saved to C:\Users\D.Harsh Rao\OneDrive\Desktop\Smart-assiant\medicine_recognizer\smart_medicine_identifier\temp\input_97971a04e7bd418ca1b0bbfe2cd3bcf2.jpg
+2026-03-01 19:29:55,823 - SmartMedicine - INFO - Image preprocessing completed
+2026-03-01 19:29:58,943 - SmartMedicine - INFO - Extracted raw text: D3155 Dal55 Dolo 5 Dab 850 Dol s50 Dobo5 Dob05 To Paracetamol Tablets IP 03650 840 1M0JIiJEl
+2026-03-01 19:29:58,945 - SmartMedicine - INFO - Cleaned text: d3155 dal55 dolo 5 dab 850 dol s50 dobo5 dob05 to paracetamol tablets ip 03650 840 1m0jiijel
+2026-03-01 19:30:07,323 - SmartMedicine - INFO - Received response from Gemini API
+2026-03-01 19:58:03,496 - SmartMedicine - INFO - Image saved to C:\Users\D.Harsh Rao\OneDrive\Desktop\Smart-assiant\medicine_recognizer\smart_medicine_identifier\temp\input_d12f5b735943444abdccf27dad253042.jpg
+2026-03-01 19:58:03,567 - SmartMedicine - INFO - Image preprocessing completed
+2026-03-01 19:58:07,446 - SmartMedicine - INFO - Extracted raw text: D3155 Dal55 Dolo 5 Dab 850 Dol s50 Dobo5 Dob05 To Paracetamol Tablets IP 03650 840 1M0JIiJEl
+2026-03-01 19:58:07,454 - SmartMedicine - INFO - Cleaned text: d3155 dal55 dolo 5 dab 850 dol s50 dobo5 dob05 to paracetamol tablets ip 03650 840 1m0jiijel
+2026-03-01 19:58:21,371 - SmartMedicine - INFO - Received response from Gemini API
